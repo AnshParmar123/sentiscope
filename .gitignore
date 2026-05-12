@@ -1,0 +1,14 @@
+.DS_Store
+.streamlit/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+users/
+user_data.json
